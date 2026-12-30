@@ -23,7 +23,7 @@ from aiogram.client.default import DefaultBotProperties
 
 # -------------------- CONFIG --------------------
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9154607070:AAGQMa380LqPrJxq26X4in3LvkvsqF1NW_8")
+BOT_TOKEN = os.getenv("9154607070:AAGQMa380LqPrJxq26X4in3LvkvsqF1NW_8", "9154607070:AAGQMa380LqPrJxq26X4in3LvkvsqF1NW_8")
 OWNER_IDS = {
     int(x.strip())
     for x in os.getenv("OWNER_IDS", "8900000395").split(",")
